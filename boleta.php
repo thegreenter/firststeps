@@ -37,7 +37,7 @@ $company->setRuc('20000000001')
 // Venta
 $invoice = (new Invoice())
     ->setTipoOperacion('0101') // Catalog. 51
-    ->setTipoDoc('01')
+    ->setTipoDoc('03') // Boleta - Catalog. 01
     ->setSerie('B001')
     ->setCorrelativo('1')
     ->setFechaEmision(new DateTime())
