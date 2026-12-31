@@ -2,6 +2,8 @@
     "name": "greenter/firststeps",
     "description": "Ejemplo de inicio utilizado en greenter.dev",
     "require": {
-        "greenter/lite": "^5.0"
-    }
+        "greenter/lite": "^6.0"
+    },
+    "minimum-stability": "beta",
+    "prefer-stable": true
 }
